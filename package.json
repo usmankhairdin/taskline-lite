@@ -5,6 +5,7 @@
   "description": "Optional CSS tooling. Open index.html directly; no build is required to use the template.",
   "license": "MIT",
   "scripts": {
+    "build": "node scripts/build-demo.cjs",
     "build:css": "tailwindcss -c tailwind.config.cjs -i assets/css/tailwind.source.css -o assets/css/tailwind.css --minify"
   },
   "devDependencies": {
